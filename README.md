@@ -35,24 +35,16 @@
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| [**ReLoop**](https://github.com/mostafamansour745-dotcom/ReLoop) | Full-stack spaced-repetition web app for revisiting coding problems | ASP.NET Core, EF Core, PostgreSQL, React, TypeScript |
-| [**DVLD**](https://github.com/mostafamansour745-dotcom/DVLD) | Driving license management desktop system | C#, .NET 10, WinForms, SQL Server |
-| [**Bank Management System**](https://github.com/mostafamansour745-dotcom/Bank-Management-System) | Console banking app with role-based permissions | C++20, OOP, File I/O |
-
----
-
 ### 🔁 ReLoop: Spaced Repetition for Coding Problems
 
-A full-stack web application that helps developers revisit coding problems they struggled with, using an **adaptive spaced-repetition schedule** based on actual solving performance.
+A web application that helps developers revisit coding problems they struggled with, using an **adaptive spaced-repetition schedule** based on actual solving performance.
 
 **Key Highlights:**
 - **Adaptive Scheduling:** Review intervals adjust based on the outcome (solved independently, solved with help, or couldn't solve).
 - **Prioritized Review Queue:** Due problems are ordered by due date, then by status priority.
 - **Snooze, Undo & Archive:** Postpone problems, undo the last review, or archive and restore without losing history.
 - **Secure by Design:** ASP.NET Core Identity with JWT authentication, per-user data isolation, and per-IP rate limiting.
-- **Tested & Deployed:** xUnit unit and integration tests; frontend on Cloudflare Workers, database on Neon PostgreSQL.
+- **Deployment:** Frontend deployed on Cloudflare Workers, database on Neon PostgreSQL.
 
 **Tech Stack:**
 
@@ -60,8 +52,6 @@ A full-stack web application that helps developers revisit coding problems they 
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
 </p>
 
@@ -126,8 +116,6 @@ A modular C++20 console banking application covering client management, financia
   &nbsp;
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   &nbsp;
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  &nbsp;
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
@@ -142,17 +130,10 @@ A modular C++20 console banking application covering client management, financia
   &nbsp;
   <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   &nbsp;
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   &nbsp;
   <img src="https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
 
 **Databases**
@@ -175,8 +156,6 @@ A modular C++20 console banking application covering client management, financia
   <img src="https://img.shields.io/badge/3--Tier_Architecture-555555?style=for-the-badge" />
   &nbsp;
   <img src="https://img.shields.io/badge/REST_APIs-555555?style=for-the-badge" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/xUnit-555555?style=for-the-badge" />
 </p>
 
 **Development Tools**
